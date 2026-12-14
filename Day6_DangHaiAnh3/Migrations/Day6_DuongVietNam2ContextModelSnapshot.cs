@@ -46,6 +46,10 @@ namespace Day6_DuongVietNam2.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
+                    b.Property<string>("Description")
+                        .HasMaxLength(2000)
+                        .HasColumnType("nvarchar(2000)");
+
                     b.Property<TimeSpan>("Duration")
                         .HasColumnType("time");
 
